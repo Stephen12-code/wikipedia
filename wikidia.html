@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Wikipedia Clone</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: black;
+  color: white;
+  text-align: center;
+}
+
+/* Logo */
+.logo {
+  font-size: 40px;
+  margin-top: 40px;
+  font-weight: bold;
+}
+
+.tagline {
+  background: #f8e6c0;
+  color: black;
+  display: inline-block;
+  padding: 5px 10px;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Container */
+.circle {
+  position: relative;
+  width: 500px;
+  height: 500px;
+  margin: 50px auto;
+}
+
+/* Languages */
+.lang {
+  position: absolute;
+  color: #6cf;
+  font-size: 16px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.lang small {
+  display: block;
+  color: #ccc;
+  font-size: 12px;
+}
+
+/* Positioning using nth-child */
+.lang:nth-child(1) { top: 0; left: 50%; transform: translate(-50%, 0); }
+.lang:nth-child(2) { top: 20%; left: 80%; }
+.lang:nth-child(3) { top: 40%; left: 90%; }
+.lang:nth-child(4) { top: 65%; left: 75%; }
+.lang:nth-child(5) { top: 85%; left: 55%; }
+.lang:nth-child(6) { top: 85%; left: 25%; }
+.lang:nth-child(7) { top: 65%; left: 5%; }
+.lang:nth-child(8) { top: 40%; left: 0; }
+.lang:nth-child(9) { top: 20%; left: 10%; }
+.lang:nth-child(10){ top: 0; left: 30%; }
+
+/* Center image */
+img{
+ position: absolute;
+ top: 20%;
+ right: 145px;
+
+}
+
+/* Search */
+.search-box {
+  margin-top: 20px;
+}
+
+input {
+  padding: 10px;
+  width: 300px;
+  border: none;
+  outline: none;
+}
+
+button {
+  padding: 10px;
+  background: #36c;
+  color: white;
+  border: none;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="logo">WIKIPEDIA</div>
+<div class="tagline">The 25 Free Encyclopedia</div>
+
+<div class="circle">
+
+  <div class="lang">English <small>6M+ articles</small></div>
+  <div class="lang">Español <small>2M+ artículos</small></div>
+  <div class="lang">Русский <small>2M+ статей</small></div>
+  <div class="lang">Deutsch <small>3M+ Artikel</small></div>
+  <div class="lang">Français <small>2.7M+ articles</small></div>
+  <div class="lang">Italiano <small>1.9M+ voci</small></div>
+  <div class="lang">Português <small>1.1M+ artigos</small></div>
+  <div class="lang">Polski <small>1.6M+ haseł</small></div>
+  <div class="lang">中文 <small>1.5M+ 条目</small></div>
+  <div class="lang">日本語 <small>1.4M+ 記事</small></div>
+
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtHZbNtitMnP2Cmsoqz0LjpWb_o08NMFVhmQ&s" alt="">
+
+</div>
+
+<div class="search-box">
+  <input type="text" placeholder="Search Wikipedia">
+  <button>click</button>
+</div>
+
+</body>
+</html>
